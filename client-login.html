@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="lk-root" content=""><meta name="lk-page" content="client-login">
+<meta name="keywords" content="legal kamkaz, india number 1 legal platform, best legal firm india, top legal company india, company registration india, private limited company registration india, pvt ltd registration online india, LLP registration india, one person company OPC india, section 8 NGO company registration, partnership firm registration india, nidhi company registration, producer company FPO india,GST registration india online, GSTIN number apply, GST return filing GSTR-1 GSTR-3B, GST annual return GSTR-9 filing, GST notice reply expert india, GST audit india, GST reconciliation GSTR-2B,income tax return ITR filing india 2025, ITR-1 ITR-2 ITR-3 ITR-4 online filing, TDS return filing form 26Q 24Q,income tax notice reply expert, tax planning advisory india, advance tax calculation india,PAN card application india, form 15CA 15CB filing, business ITR filing india,trademark registration india online, brand name registration india, logo trademark india,trademark objection reply expert, trademark renewal india, copyright registration india,patent filing india, design registration india, trademark search india, trademark assignment,ROC annual filing AOC-4 MGT-7, MCA compliance india, DIR-3 KYC annual filing,LLP annual filing form 8 form 11, EPF PF registration india, payroll compliance india,accounting bookkeeping services india, statutory audit CA india, MCA event compliance,FSSAI food license india, MSME udyam registration india, import export code IEC DGFT,digital signature certificate DSC class 3, shop act license india, startup india DPIIT recognition,RERA registration india, ISO 9001 certification india,CA services jaipur rajasthan, legal services jaipur, legal services bikaner rajasthan,chartered accountant jaipur, company secretary CS jaipur, trademark attorney india,GST consultant india, tax consultant india, corporate legal services india,free legal consultation india, 50000 happy clients, pan india legal services,affordable legal services india, express company registration, online legal services india,legal compliance india, business registration india online, startup legal services india">
+<title>Client Portal | Legal Kamkaz</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body{background:var(--off-white)}
+.login-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 16px;background:var(--grad-hero)}
+.login-card{background:#fff;border-radius:24px;padding:44px;max-width:420px;width:100%;box-shadow:0 24px 80px rgba(0,0,0,.2)}
+.login-logo{text-align:center;margin-bottom:28px}
+.login-logo img{height:50px;margin:0 auto 10px}
+.portal-screen{display:none}
+.portal-screen.active{display:block}
+/* Dashboard */
+.dash-header{background:var(--grad-dark);padding:18px 0;margin-bottom:0}
+.client-portal{padding:32px 0;background:var(--off-white);min-height:80vh}
+.portal-card{background:#fff;border:1px solid var(--gray-200);border-radius:16px;padding:24px;box-shadow:var(--shadow);margin-bottom:20px}
+.stat-mini{background:#fff;border:1px solid var(--gray-200);border-radius:14px;padding:18px;text-align:center}
+.stat-mini .num{font-family:var(--font-heading);font-size:28px;font-weight:800;color:var(--blue)}
+.stat-mini .lbl{font-size:12px;color:var(--gray-500);font-weight:600;margin-top:3px}
+.status-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 12px;border-radius:100px;font-size:12px;font-weight:700}
+.status-active{background:#dcfce7;color:#166534}
+.status-progress{background:#dbeafe;color:#1d4ed8}
+.status-pending{background:#fef3c7;color:#92400e}
+.status-complete{background:#f0fdf4;color:var(--success)}
+.svc-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--gray-100);gap:12px;flex-wrap:wrap}
+.svc-row:last-child{border:none}
+.pay-row{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--gray-100);gap:12px}
+.pay-row:last-child{border:none}
+.nav-tab{padding:10px 16px;border-radius:10px;font-size:13px;font-weight:600;color:var(--gray-500);cursor:pointer;display:flex;align-items:center;gap:7px;transition:var(--transition);border:none;background:none;width:100%;text-align:left}
+.nav-tab.active,.nav-tab:hover{background:var(--info-bg);color:var(--blue)}
+.portal-sidebar{background:#fff;border:1px solid var(--gray-200);border-radius:16px;padding:16px;box-shadow:var(--shadow);position:sticky;top:80px}
+.portal-layout{display:grid;grid-template-columns:200px 1fr;gap:20px}
+@media(max-width:768px){.portal-layout{grid-template-columns:1fr}}
+.tab-content{display:none}
+.tab-content.active{display:block}
+/* Payment Modal */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:2000;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal-box{background:#fff;border-radius:20px;padding:32px;max-width:420px;width:100%;box-shadow:0 24px 80px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div class="portal-screen active" id="loginScreen">
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-logo">
+        <img src="assets/logo.png" alt="Legal Kamkaz" onerror="this.style.display='none'">
+        <div style="font-family:var(--font-heading);font-size:22px;font-weight:800;color:var(--navy)">Legal <span style="background:var(--grad-primary);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Kamkaz</span></div>
+        <div style="font-size:13px;color:var(--gray-500);margin-top:4px">Client Portal</div>
+      </div>
+      <div style="background:var(--info-bg);border-radius:14px;padding:16px;margin-bottom:24px;text-align:center">
+        <i class="fas fa-user-circle" style="font-size:36px;color:var(--blue);margin-bottom:8px;display:block"></i>
+        <div style="font-size:15px;font-weight:700;color:var(--gray-800)">Welcome Back!</div>
+        <div style="font-size:13px;color:var(--gray-500);margin-top:3px">View services, payments & documents</div>
+      </div>
+      <div class="form-group"><label class="form-label"><i class="fas fa-envelope"></i> Email / Phone</label><input type="text" class="form-control" id="clEmail" placeholder="Enter email or phone number"></div>
+      <div class="form-group"><label class="form-label"><i class="fas fa-lock"></i> Password</label>
+        <div style="position:relative"><input type="password" class="form-control" id="clPass" placeholder="Enter password" style="padding-right:44px" onkeypress="if(event.key==='Enter')clientLogin()">
+        <button onclick="togglePass('clPass')" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--gray-400)"><i class="fas fa-eye" id="clPassIcon"></i></button></div>
+      </div>
+      <button onclick="clientLogin()" class="btn btn-primary w-full btn-lg" style="justify-content:center"><i class="fas fa-sign-in-alt"></i> Login to Portal</button>
+      <div style="text-align:center;margin-top:16px">
+        <a href="#" onclick="demoLogin()" style="font-size:13px;color:var(--blue);font-weight:600"><i class="fas fa-eye"></i> View Demo Portal</a>
+      </div>
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--gray-200);text-align:center">
+        <p style="font-size:13px;color:var(--gray-500)">Don't have an account? <a href="contact.html" style="color:var(--blue);font-weight:600">Contact Us</a></p>
+        <p style="font-size:12px;color:var(--gray-400);margin-top:8px">For account access, contact our team at <a href="tel:+918955555427" style="color:var(--blue)">8955555427</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="portal-screen" id="dashScreen">
+  <!-- Dash Header -->
+  <div class="dash-header">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+        <div style="display:flex;align-items:center;gap:14px">
+          <a href="index.html" style="color:#fff;font-size:18px"><i class="fas fa-arrow-left"></i></a>
+          <div>
+            <div style="font-family:var(--font-heading);font-size:16px;font-weight:800;color:#fff">Legal <span style="color:#60a5fa">Kamkaz</span> Client Portal</div>
+            <div style="font-size:12px;color:rgba(255,255,255,.5)">Your personal legal dashboard</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <div style="display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:100px;padding:8px 16px">
+            <div style="width:32px;height:32px;border-radius:50%;background:var(--grad-primary);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:13px" id="clientInitial">R</div>
+            <div><div style="font-size:13px;font-weight:700;color:#fff" id="clientName">Demo Client</div><div style="font-size:11px;color:rgba(255,255,255,.45)" id="clientPhone">+91 89XXXXXXXX</div></div>
+          </div>
+          <button onclick="clientLogout()" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:100px;padding:8px 16px;color:rgba(255,255,255,.7);font-size:13px;cursor:pointer;font-weight:600"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-portal">
+    <div class="container">
+      <!-- Stats Row -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px">
+        <div class="stat-mini"><i class="fas fa-briefcase" style="font-size:22px;color:var(--blue);margin-bottom:6px;display:block"></i><div class="num" id="statServices">5</div><div class="lbl">Active Services</div></div>
+        <div class="stat-mini"><i class="fas fa-check-circle" style="font-size:22px;color:var(--success);margin-bottom:6px;display:block"></i><div class="num" id="statCompleted" style="color:var(--success)">8</div><div class="lbl">Completed</div></div>
+        <div class="stat-mini"><i class="fas fa-exclamation-circle" style="font-size:22px;color:var(--gold);margin-bottom:6px;display:block"></i><div class="num" id="statDue" style="color:var(--gold)">₹0</div><div class="lbl">Due Balance</div></div>
+        <div class="stat-mini"><i class="fas fa-clock" style="font-size:22px;color:#7c3aed;margin-bottom:6px;display:block"></i><div class="num" id="statUpcoming" style="color:#7c3aed">3</div><div class="lbl">Upcoming Deadlines</div></div>
+      </div>
+      <!-- Layout -->
+      <div class="portal-layout">
+        <!-- Sidebar -->
+        <div class="portal-sidebar">
+          <div style="font-size:11px;font-weight:800;color:var(--gray-400);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px">Menu</div>
+          <button class="nav-tab active" onclick="showTab('overview')"><i class="fas fa-home"></i> Overview</button>
+          <button class="nav-tab" onclick="showTab('services')"><i class="fas fa-briefcase"></i> My Services</button>
+          <button class="nav-tab" onclick="showTab('payments')"><i class="fas fa-credit-card"></i> Payments</button>
+          <button class="nav-tab" onclick="showTab('documents')"><i class="fas fa-folder"></i> Documents</button>
+          <button class="nav-tab" onclick="showTab('deadlines')"><i class="fas fa-calendar-alt"></i> Deadlines</button>
+          <button class="nav-tab" onclick="showTab('support')"><i class="fas fa-headset"></i> Support</button>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--gray-200)">
+            <a href="https://wa.me/918955555427" target="_blank" class="btn btn-primary btn-sm w-full" style="justify-content:center"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+        <!-- Main Content -->
+        <div>
+          <!-- OVERVIEW TAB -->
+          <div class="tab-content active" id="tab-overview">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px"><i class="fas fa-bell" style="color:var(--gold)"></i><h3 style="font-size:16px;font-weight:700">Recent Updates</h3></div>
+              <div id="notifList">
+                <div style="display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--gray-100)"><div style="width:8px;height:8px;border-radius:50%;background:var(--blue);flex-shrink:0;margin-top:6px"></div><div><div style="font-size:13.5px;font-weight:600;color:var(--gray-800)">GST Return Filed Successfully</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">GSTR-3B for Feb 2025 filed on time · 2 days ago</div></div></div>
+                <div style="display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--gray-100)"><div style="width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0;margin-top:6px"></div><div><div style="font-size:13.5px;font-weight:600;color:var(--gray-800)">Payment Reminder</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Invoice #LK-2025-089 due on March 31, 2025</div></div></div>
+                <div style="display:flex;gap:12px;padding:12px 0"><div style="width:8px;height:8px;border-radius:50%;background:var(--success);flex-shrink:0;margin-top:6px"></div><div><div style="font-size:13.5px;font-weight:600;color:var(--gray-800)">ROC Annual Filing Completed</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">AOC-4 and MGT-7 filed for FY 2023-24 · 1 week ago</div></div></div>
+              </div>
+            </div>
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px"><i class="fas fa-calendar" style="color:var(--blue)"></i><h3 style="font-size:16px;font-weight:700">Upcoming Compliance Deadlines</h3></div>
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--gray-100)"><div><div style="font-size:14px;font-weight:600;color:var(--gray-800)">GSTR-1 Filing</div><div style="font-size:12px;color:var(--gray-400)">March 2025</div></div><span style="background:#fef3c7;color:#92400e;padding:4px 12px;border-radius:100px;font-size:12px;font-weight:700">Due: Mar 11</span></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--gray-100)"><div><div style="font-size:14px;font-weight:600;color:var(--gray-800)">GSTR-3B Filing</div><div style="font-size:12px;color:var(--gray-400)">March 2025</div></div><span style="background:#fef3c7;color:#92400e;padding:4px 12px;border-radius:100px;font-size:12px;font-weight:700">Due: Mar 20</span></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0"><div><div style="font-size:14px;font-weight:600;color:var(--gray-800)">TDS Return (Q4 2024-25)</div><div style="font-size:12px;color:var(--gray-400)">FY 2024-25</div></div><span style="background:#dbeafe;color:#1d4ed8;padding:4px 12px;border-radius:100px;font-size:12px;font-weight:700">Due: May 31</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SERVICES TAB -->
+          <div class="tab-content" id="tab-services">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px"><i class="fas fa-briefcase" style="color:var(--blue)"></i><h3 style="font-size:16px;font-weight:700">My Services</h3></div>
+              <div>
+                <div class="svc-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">GST Return Filing</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Monthly · GSTR-1 & 3B · Started Jan 2024</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><span class="status-badge status-active"><i class="fas fa-circle" style="font-size:7px"></i> Active</span><span style="font-size:12px;color:var(--gray-400)">Next: Apr 11</span></div></div>
+                <div class="svc-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">ROC Annual Compliance</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Annual · AOC-4, MGT-7 · FY 2024-25</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><span class="status-badge status-progress"><i class="fas fa-spinner" style="font-size:7px"></i> In Progress</span><span style="font-size:12px;color:var(--gray-400)">ETA: Sep 30</span></div></div>
+                <div class="svc-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">Trademark Registration</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Class 35 · Filed Mar 2024 · Pending Exam</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><span class="status-badge status-pending"><i class="fas fa-clock" style="font-size:7px"></i> Pending</span><span style="font-size:12px;color:var(--gray-400)">Filed</span></div></div>
+                <div class="svc-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">Income Tax Return</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Individual · FY 2023-24 · AY 2024-25</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><span class="status-badge status-complete"><i class="fas fa-check" style="font-size:7px"></i> Completed</span><span style="font-size:12px;color:var(--gray-400)">Filed Jul 2024</span></div></div>
+                <div class="svc-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">TDS Return</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Q3 FY 2024-25 · 26Q</div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><span class="status-badge status-complete"><i class="fas fa-check" style="font-size:7px"></i> Completed</span><span style="font-size:12px;color:var(--gray-400)">Filed Jan 2025</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PAYMENTS TAB -->
+          <div class="tab-content" id="tab-payments">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;flex-wrap:wrap;gap:12px">
+                <div style="display:flex;align-items:center;gap:10px"><i class="fas fa-credit-card" style="color:var(--blue)"></i><h3 style="font-size:16px;font-weight:700">Payment History</h3></div>
+                <div style="background:var(--error-bg);border:1px solid rgba(220,38,38,.2);border-radius:12px;padding:10px 16px"><div style="font-size:11px;font-weight:700;color:var(--error);text-transform:uppercase;letter-spacing:.06em">Due Balance</div><div style="font-size:22px;font-weight:800;color:var(--error);font-family:var(--font-heading)" id="dueBalanceDisplay">₹2,500</div></div>
+              </div>
+              <div id="paymentList">
+                <div class="pay-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">#LK-2025-089 · GST Filing (Mar 2025)</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Invoice Date: Mar 1, 2025 · Due: Mar 31</div></div><div style="text-align:right"><div style="font-size:15px;font-weight:700;color:var(--error)">₹2,500</div><button onclick="showPayModal('GST Filing March 2025','2500')" class="btn btn-primary btn-xs" style="margin-top:5px"><i class="fas fa-credit-card"></i> Pay Now</button></div></div>
+                <div class="pay-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">#LK-2025-067 · ROC Filing FY 2024-25</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Invoice Date: Feb 15, 2025 · Paid: Feb 20</div></div><div style="text-align:right"><div style="font-size:15px;font-weight:700;color:var(--success)">₹8,500</div><span class="status-badge status-complete" style="margin-top:5px;display:inline-flex"><i class="fas fa-check"></i> Paid</span></div></div>
+                <div class="pay-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">#LK-2025-041 · ITR Filing AY 2024-25</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Invoice Date: Jul 15, 2024 · Paid: Jul 18</div></div><div style="text-align:right"><div style="font-size:15px;font-weight:700;color:var(--success)">₹3,500</div><span class="status-badge status-complete" style="margin-top:5px;display:inline-flex"><i class="fas fa-check"></i> Paid</span></div></div>
+                <div class="pay-row"><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">#LK-2024-198 · Trademark Registration</div><div style="font-size:12px;color:var(--gray-400);margin-top:2px">Invoice Date: Mar 1, 2024 · Paid: Mar 5</div></div><div style="text-align:right"><div style="font-size:15px;font-weight:700;color:var(--success)">₹12,000</div><span class="status-badge status-complete" style="margin-top:5px;display:inline-flex"><i class="fas fa-check"></i> Paid</span></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DOCUMENTS TAB -->
+          <div class="tab-content" id="tab-documents">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px"><i class="fas fa-folder" style="color:var(--gold)"></i><h3 style="font-size:16px;font-weight:700">My Documents</h3></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                <div style="border:1px solid var(--gray-200);border-radius:12px;padding:16px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:var(--transition)" onmouseover="this.style.borderColor='var(--blue)'" onmouseout="this.style.borderColor='var(--gray-200)'">
+                  <i class="fas fa-file-pdf" style="font-size:28px;color:#dc2626;flex-shrink:0"></i>
+                  <div><div style="font-size:13px;font-weight:700;color:var(--gray-800)">GST Certificate</div><div style="font-size:11px;color:var(--gray-400)">Registration Certificate · PDF</div></div>
+                </div>
+                <div style="border:1px solid var(--gray-200);border-radius:12px;padding:16px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:var(--transition)" onmouseover="this.style.borderColor='var(--blue)'" onmouseout="this.style.borderColor='var(--gray-200)'">
+                  <i class="fas fa-file-pdf" style="font-size:28px;color:#dc2626;flex-shrink:0"></i>
+                  <div><div style="font-size:13px;font-weight:700;color:var(--gray-800)">ITR Acknowledgment</div><div style="font-size:11px;color:var(--gray-400)">AY 2024-25 · ITR-V · PDF</div></div>
+                </div>
+                <div style="border:1px solid var(--gray-200);border-radius:12px;padding:16px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:var(--transition)" onmouseover="this.style.borderColor='var(--blue)'" onmouseout="this.style.borderColor='var(--gray-200)'">
+                  <i class="fas fa-file-alt" style="font-size:28px;color:var(--blue);flex-shrink:0"></i>
+                  <div><div style="font-size:13px;font-weight:700;color:var(--gray-800)">ROC Filing Receipt</div><div style="font-size:11px;color:var(--gray-400)">MGT-7 SRN · PDF</div></div>
+                </div>
+                <div style="border:1px solid var(--gray-200);border-radius:12px;padding:16px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:var(--transition)" onmouseover="this.style.borderColor='var(--blue)'" onmouseout="this.style.borderColor='var(--gray-200)'">
+                  <i class="fas fa-file-alt" style="font-size:28px;color:#7c3aed;flex-shrink:0"></i>
+                  <div><div style="font-size:13px;font-weight:700;color:var(--gray-800)">TM Application Copy</div><div style="font-size:11px;color:var(--gray-400)">Class 35 · Status: Pending · PDF</div></div>
+                </div>
+              </div>
+              <div style="background:var(--info-bg);border-radius:12px;padding:14px;margin-top:16px;font-size:13px;color:var(--blue)"><i class="fas fa-info-circle"></i> Documents shown here are samples. Actual documents are shared via email and WhatsApp. Contact <a href="tel:+918955555427" style="font-weight:700">8955555427</a> for specific documents.</div>
+            </div>
+          </div>
+
+          <!-- DEADLINES TAB -->
+          <div class="tab-content" id="tab-deadlines">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px"><i class="fas fa-calendar-alt" style="color:var(--blue)"></i><h3 style="font-size:16px;font-weight:700">Compliance Calendar</h3></div>
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div style="display:flex;gap:14px;align-items:center;padding:14px;background:var(--error-bg);border:1px solid rgba(220,38,38,.2);border-radius:12px"><div style="width:44px;height:44px;border-radius:10px;background:#dc2626;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0"><div style="font-size:16px;font-weight:800;color:#fff;line-height:1">11</div><div style="font-size:9px;color:rgba(255,255,255,.7)">APR</div></div><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">GSTR-1 Filing</div><div style="font-size:12px;color:var(--gray-500)">Monthly Return · March 2025 · Penalty: ₹50/day</div></div><span style="margin-left:auto;font-size:11px;font-weight:700;color:#dc2626;background:var(--error-bg);padding:3px 8px;border-radius:6px">URGENT</span></div>
+                <div style="display:flex;gap:14px;align-items:center;padding:14px;background:#fffbeb;border:1px solid rgba(217,119,6,.2);border-radius:12px"><div style="width:44px;height:44px;border-radius:10px;background:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0"><div style="font-size:16px;font-weight:800;color:#fff;line-height:1">20</div><div style="font-size:9px;color:rgba(255,255,255,.7)">APR</div></div><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">GSTR-3B Filing</div><div style="font-size:12px;color:var(--gray-500)">Monthly Return + Tax Payment · March 2025</div></div><span style="margin-left:auto;font-size:11px;font-weight:700;color:var(--gold);background:#fffbeb;padding:3px 8px;border-radius:6px">DUE SOON</span></div>
+                <div style="display:flex;gap:14px;align-items:center;padding:14px;background:var(--info-bg);border:1px solid rgba(37,99,235,.15);border-radius:12px"><div style="width:44px;height:44px;border-radius:10px;background:var(--blue);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0"><div style="font-size:16px;font-weight:800;color:#fff;line-height:1">30</div><div style="font-size:9px;color:rgba(255,255,255,.7)">SEP</div></div><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">DIR-3 KYC</div><div style="font-size:12px;color:var(--gray-500)">Annual DIN KYC · Penalty if missed: ₹5,000</div></div><span style="margin-left:auto;font-size:11px;font-weight:700;color:var(--blue);background:var(--info-bg);padding:3px 8px;border-radius:6px">UPCOMING</span></div>
+                <div style="display:flex;gap:14px;align-items:center;padding:14px;background:var(--info-bg);border:1px solid rgba(37,99,235,.15);border-radius:12px"><div style="width:44px;height:44px;border-radius:10px;background:var(--blue);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0"><div style="font-size:16px;font-weight:800;color:#fff;line-height:1">31</div><div style="font-size:9px;color:rgba(255,255,255,.7)">JUL</div></div><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">ITR Filing</div><div style="font-size:12px;color:var(--gray-500)">Individual Income Tax Return · FY 2025-26</div></div><span style="margin-left:auto;font-size:11px;font-weight:700;color:var(--blue);background:var(--info-bg);padding:3px 8px;border-radius:6px">UPCOMING</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUPPORT TAB -->
+          <div class="tab-content" id="tab-support">
+            <div class="portal-card">
+              <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px"><i class="fas fa-headset" style="color:var(--blue)"></i><h3 style="font-size:16px;font-weight:700">Get Support</h3></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px">
+                <a href="https://wa.me/918955555427" target="_blank" style="display:flex;align-items:center;gap:12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:18px;text-decoration:none"><i class="fab fa-whatsapp" style="font-size:28px;color:#25D366"></i><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">WhatsApp</div><div style="font-size:12px;color:var(--gray-500)">Chat instantly</div></div></a>
+                <a href="tel:+918955555427" style="display:flex;align-items:center;gap:12px;background:var(--info-bg);border:1px solid rgba(37,99,235,.2);border-radius:14px;padding:18px;text-decoration:none"><i class="fas fa-phone" style="font-size:28px;color:var(--blue)"></i><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">Call Us</div><div style="font-size:12px;color:var(--gray-500)">8955555427</div></div></a>
+                <a href="mailto:info@legalkamkaz.com" style="display:flex;align-items:center;gap:12px;background:#fffbeb;border:1px solid rgba(217,119,6,.2);border-radius:14px;padding:18px;text-decoration:none"><i class="fas fa-envelope" style="font-size:28px;color:var(--gold)"></i><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">Email</div><div style="font-size:12px;color:var(--gray-500)">info@legalkamkaz.com</div></div></a>
+                <a href="contact.html" style="display:flex;align-items:center;gap:12px;background:#faf5ff;border:1px solid rgba(124,58,237,.2);border-radius:14px;padding:18px;text-decoration:none"><i class="fas fa-ticket-alt" style="font-size:28px;color:#7c3aed"></i><div><div style="font-size:14px;font-weight:700;color:var(--gray-800)">Raise Request</div><div style="font-size:12px;color:var(--gray-500)">New service request</div></div></a>
+              </div>
+              <div class="form-group"><label class="form-label">Send a Message to Your Manager</label><textarea class="form-control" rows="3" id="supportMsg" placeholder="Type your query or message..."></textarea></div>
+              <button onclick="sendSupportMsg()" class="btn btn-primary btn-lg" style="justify-content:center"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div class="modal-overlay" id="payModal" style="display:none">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px"><h3 class="h3">Make Payment</h3><button onclick="closePayModal()" style="background:var(--gray-100);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:16px">✕</button></div>
+    <div style="background:var(--info-bg);border-radius:12px;padding:16px;margin-bottom:20px">
+      <div style="font-size:13px;color:var(--gray-500);margin-bottom:4px">Amount Due</div>
+      <div style="font-size:28px;font-weight:800;color:var(--blue);font-family:var(--font-heading)" id="modalAmount">₹2,500</div>
+      <div style="font-size:13px;color:var(--gray-600);margin-top:4px" id="modalService">GST Filing March 2025</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px">
+      <a id="payUPI" href="#" target="_blank" class="btn btn-primary btn-lg" style="justify-content:center"><i class="fas fa-qrcode"></i> Pay via UPI / PhonePe / GPay</a>
+      <a href="https://wa.me/918955555427" target="_blank" class="btn btn-outline btn-lg" style="justify-content:center"><i class="fab fa-whatsapp"></i> Confirm Payment on WhatsApp</a>
+    </div>
+    <p style="font-size:12px;color:var(--gray-400);text-align:center">UPI ID: legalkamkaz@upi | After payment, share screenshot on WhatsApp for instant receipt.</p>
+  </div>
+</div>
+
+<script>
+// Login function
+function clientLogin(){
+  const email = document.getElementById('clEmail').value.trim();
+  const pass = document.getElementById('clPass').value.trim();
+  if(!email || !pass){ alert('Please enter email/phone and password'); return; }
+  // Demo login - in production connect to backend
+  showDashboard('Demo Client', email);
+}
+
+function demoLogin(){
+  showDashboard('Demo Client', '+91 89XXXXXXXX');
+}
+
+function showDashboard(name, phone){
+  document.getElementById('loginScreen').classList.remove('active');
+  document.getElementById('dashScreen').classList.add('active');
+  document.getElementById('clientName').textContent = name;
+  document.getElementById('clientPhone').textContent = phone;
+  document.getElementById('clientInitial').textContent = name.charAt(0).toUpperCase();
+}
+
+function clientLogout(){
+  document.getElementById('dashScreen').classList.remove('active');
+  document.getElementById('loginScreen').classList.add('active');
+}
+
+function togglePass(id){
+  const inp = document.getElementById(id);
+  inp.type = inp.type === 'password' ? 'text' : 'password';
+}
+
+function showTab(tab){
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + tab).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+
+function showPayModal(service, amount){
+  document.getElementById('modalService').textContent = service;
+  document.getElementById('modalAmount').textContent = '₹' + parseInt(amount).toLocaleString('en-IN');
+  document.getElementById('payUPI').href = `upi://pay?pa=legalkamkaz@upi&pn=Legal+Kamkaz&am=${amount}&cu=INR&tn=${encodeURIComponent(service)}`;
+  document.getElementById('payModal').style.display = 'flex';
+}
+
+function closePayModal(){
+  document.getElementById('payModal').style.display = 'none';
+}
+
+function sendSupportMsg(){
+  const msg = document.getElementById('supportMsg').value.trim();
+  if(!msg){ alert('Please type your message'); return; }
+  const text = encodeURIComponent(`Hello Legal Kamkaz! (Client Portal Query)\n\n${msg}`);
+  window.open(`https://wa.me/918955555427?text=${text}`, '_blank');
+}
+
+// Close modal on overlay click
+document.getElementById('payModal').addEventListener('click', function(e){
+  if(e.target === this) closePayModal();
+});
+</script>
+</body>
+</html>

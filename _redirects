@@ -1,0 +1,21 @@
+# Legal Kamkaz - Netlify Redirects
+
+# Service detail page - direct access
+/service    /service.html    200
+/service/   /service.html    200
+
+# Services list page
+/services   /services.html   200
+/services/  /services.html   200
+
+# Blog
+/blog       /blog/index.html  200
+
+# Tools
+/tools      /tools/index.html  200
+
+# Admin
+/admin      /admin/login.html  302
+
+# 404
+/*          /404.html          404

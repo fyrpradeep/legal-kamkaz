@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="keywords" content="legal kamkaz, india number 1 legal platform, best legal firm india, top legal company india, company registration india, private limited company registration india, pvt ltd registration online india, LLP registration india, one person company OPC india, section 8 NGO company registration, partnership firm registration india, nidhi company registration, producer company FPO india,GST registration india online, GSTIN number apply, GST return filing GSTR-1 GSTR-3B, GST annual return GSTR-9 filing, GST notice reply expert india, GST audit india, GST reconciliation GSTR-2B,income tax return ITR filing india 2025, ITR-1 ITR-2 ITR-3 ITR-4 online filing, TDS return filing form 26Q 24Q,income tax notice reply expert, tax planning advisory india, advance tax calculation india,PAN card application india, form 15CA 15CB filing, business ITR filing india,trademark registration india online, brand name registration india, logo trademark india,trademark objection reply expert, trademark renewal india, copyright registration india,patent filing india, design registration india, trademark search india, trademark assignment,ROC annual filing AOC-4 MGT-7, MCA compliance india, DIR-3 KYC annual filing,LLP annual filing form 8 form 11, EPF PF registration india, payroll compliance india,accounting bookkeeping services india, statutory audit CA india, MCA event compliance,FSSAI food license india, MSME udyam registration india, import export code IEC DGFT,digital signature certificate DSC class 3, shop act license india, startup india DPIIT recognition,RERA registration india, ISO 9001 certification india,CA services jaipur rajasthan, legal services jaipur, legal services bikaner rajasthan,chartered accountant jaipur, company secretary CS jaipur, trademark attorney india,GST consultant india, tax consultant india, corporate legal services india,free legal consultation india, 50000 happy clients, pan india legal services,affordable legal services india, express company registration, online legal services india,legal compliance india, business registration india online, startup legal services india">
+<meta name="description" content="Legal Kamkaz Knowledge Hub – Expert articles on GST updates 2025, company registration guide, trademark tips, income tax filing, and business compliance. India's best legal blog.">
+<meta name="lk-root" content="../"><meta name="lk-page" content="blog">
+<title>Legal Knowledge Hub | Articles & Guides | Legal Kamkaz</title>
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.blog-header-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.blog-header-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.blog-header-grid{grid-template-columns:1fr}}
+.blog-filter{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.filter-btn{padding:8px 18px;border-radius:100px;font-size:13px;font-weight:600;background:var(--gray-100);color:var(--gray-600);cursor:pointer;border:1.5px solid transparent;transition:var(--transition)}
+.filter-btn:hover,.filter-btn.active{background:var(--grad-primary);color:#fff;border-color:transparent;box-shadow:var(--shadow-blue)}
+.blog-main-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.blog-main-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.blog-main-grid{grid-template-columns:1fr}}
+.featured-post{background:var(--grad-dark);border-radius:24px;padding:40px;color:#fff;margin-bottom:40px;position:relative;overflow:hidden}
+.featured-post::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:radial-gradient(circle,rgba(37,99,235,.25),transparent);border-radius:50%}
+</style>
+</head>
+<body>
+<div id="lk-header"></div>
+<div class="page-hero"><div class="page-hero-bg"></div>
+<div class="container" style="position:relative;z-index:1">
+  <div class="label-tag white mb-16"><i class="fas fa-book-open"></i> Knowledge Hub</div>
+  <h1 class="display-lg text-white mb-12">Legal Knowledge Hub</h1>
+  <p style="color:rgba(255,255,255,.65);font-size:17px;max-width:600px">Expert insights, practical guides, and the latest updates on Indian business law, tax, GST, and compliance – written by our CA, CS and legal team.</p>
+</div></div>
+<div class="breadcrumb-wrap"><div class="container"><div class="breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><span class="current">Knowledge Hub</span></div></div></div>
+
+<section class="section"><div class="container">
+  <!-- Filter -->
+  <div class="blog-filter">
+    <button class="filter-btn active" onclick="filterBlogs('all',this)">All Articles</button>
+    <button class="filter-btn" onclick="filterBlogs('gst',this)">📋 GST</button>
+    <button class="filter-btn" onclick="filterBlogs('company-law',this)">🏢 Company Law</button>
+    <button class="filter-btn" onclick="filterBlogs('income-tax',this)">💰 Income Tax</button>
+    <button class="filter-btn" onclick="filterBlogs('trademark',this)">™ Trademark</button>
+    <button class="filter-btn" onclick="filterBlogs('compliance',this)">✅ Compliance</button>
+    <button class="filter-btn" onclick="filterBlogs('startup',this)">🚀 Startup</button>
+  </div>
+  <!-- Blog Grid -->
+  <div class="blog-main-grid" id="blogGrid"></div>
+  <div class="text-center mt-40">
+    <button onclick="loadMore()" id="loadMoreBtn" class="btn btn-outline btn-lg">Load More Articles <i class="fas fa-arrow-down"></i></button>
+  </div>
+</div></section>
+
+<!-- NEWSLETTER -->
+<section class="section" style="background:var(--off-white)">
+  <div class="container-sm text-center">
+    <div class="section-tag mb-16"><i class="fas fa-envelope"></i> Newsletter</div>
+    <h2 class="h1 mb-12">Stay Updated with Legal Changes</h2>
+    <p class="text-muted mb-28 body-lg">Get weekly updates on GST, income tax, company law, and business compliance directly in your inbox. Join 25,000+ subscribers.</p>
+    <div style="display:flex;gap:12px;max-width:480px;margin:0 auto;flex-wrap:wrap">
+      <input type="email" class="form-control" placeholder="Enter your email address" style="flex:1">
+      <button class="btn btn-primary" onclick="alert('Thank you for subscribing! You will receive our newsletter soon.')">Subscribe Free</button>
+    </div>
+    <p style="font-size:12px;color:var(--gray-400);margin-top:12px">No spam. Unsubscribe anytime. 100% free.</p>
+  </div>
+</section>
+
+<div id="lk-footer"></div>
+<script src="../js/components.js"></script>
+<script>
+const POSTS=[
+  {slug:"gst-update-2025",cat:"gst",icon:"📋",bg:"linear-gradient(135deg,#dbeafe,#bfdbfe)",title:"GST Return Filing Guidelines Updated for FY 2025-26: Complete Guide",excerpt:"CBIC has released comprehensive new guidelines affecting GSTR-1, GSTR-3B and ITC claims. Here's everything every business must know.",date:"March 15, 2025",author:"CA Team",read:"8 min read"},
+  {slug:"company-registration-guide",cat:"company-law",icon:"🏢",bg:"linear-gradient(135deg,#dcfce7,#bbf7d0)",title:"Pvt Ltd vs LLP vs OPC: Which Business Structure is Right for You in 2025?",excerpt:"A comprehensive comparison of all business structures available in India – features, benefits, compliance requirements, and which suits you best.",date:"March 8, 2025",author:"CS Team",read:"12 min read"},
+  {slug:"trademark-guide-2025",cat:"trademark",icon:"™",bg:"linear-gradient(135deg,#fef3c7,#fde68a)",title:"Complete Guide to Trademark Registration in India 2025: Process, Timeline & Tips",excerpt:"Everything you need to know about registering your brand legally – from search to certificate. Step-by-step guide by our IP team.",date:"Feb 28, 2025",author:"IP Team",read:"10 min read"},
+  {slug:"itr-filing-guide-2025",cat:"income-tax",icon:"💰",bg:"linear-gradient(135deg,#f0fdf4,#dcfce7)",title:"Income Tax Return Filing for FY 2025-26: New Rules, Deadlines & Deductions",excerpt:"Complete guide to ITR filing under both old and new tax regimes. Key changes, important deductions, and tips to maximize your refund.",date:"Feb 20, 2025",author:"Tax Team",read:"11 min read"},
+  {slug:"startup-india-2025",cat:"startup",icon:"🚀",bg:"linear-gradient(135deg,#ede9fe,#ddd6fe)",title:"Startup India Registration 2025: Complete Guide to DPIIT Recognition & Benefits",excerpt:"How to get DPIIT recognition, what benefits you unlock, and how to claim Section 80-IAC income tax exemption.",date:"Feb 14, 2025",author:"CA Team",read:"9 min read"},
+  {slug:"roc-compliance-checklist",cat:"compliance",icon:"📋",bg:"linear-gradient(135deg,#fff7ed,#ffedd5)",title:"ROC Annual Compliance Checklist 2025: Deadlines Every Company Director Must Know",excerpt:"Complete monthly compliance calendar for private limited companies. Never miss a deadline with this comprehensive ROC compliance checklist.",date:"Jan 31, 2025",author:"CS Team",read:"7 min read"},
+  {slug:"gst-input-tax-credit",cat:"gst",icon:"🔄",bg:"linear-gradient(135deg,#ecfdf5,#d1fae5)",title:"GST Input Tax Credit Rules 2025: What You Can and Cannot Claim",excerpt:"Detailed explanation of eligible ITC, blocked credits under Section 17(5), and best practices for maximizing your GST input tax credit.",date:"Jan 24, 2025",author:"GST Team",read:"9 min read"},
+  {slug:"msme-benefits-guide",cat:"startup",icon:"🏭",bg:"linear-gradient(135deg,#fff1f2,#ffe4e6)",title:"MSME Registration Benefits 2025: 20+ Schemes & Benefits You're Missing Out On",excerpt:"Udyam registration is free but most MSMEs don't use the benefits. Here are 20+ government schemes, subsidies and advantages only for MSMEs.",date:"Jan 17, 2025",author:"Business Team",read:"8 min read"},
+  {slug:"section-80c-guide",cat:"income-tax",icon:"💡",bg:"linear-gradient(135deg,#f0f9ff,#e0f2fe)",title:"Section 80C Investments 2025: Complete List of ₹1.5 Lakh Deductions Explained",excerpt:"Maximize your Section 80C deduction of ₹1.5 lakhs. LIC, PPF, ELSS, NPS, home loan principal – every eligible investment explained.",date:"Jan 10, 2025",author:"Tax Team",read:"10 min read"},
+  {slug:"pvt-ltd-compliance",cat:"compliance",icon:"🏢",bg:"linear-gradient(135deg,#fafafa,#e5e7eb)",title:"Private Limited Company Annual Compliance Calendar 2025: Month-by-Month Guide",excerpt:"Every compliance deadline for Pvt Ltd companies in 2025. GST, TDS, ROC, Income Tax – all in one comprehensive calendar.",date:"Jan 3, 2025",author:"CS Team",read:"8 min read"},
+  {slug:"fssai-license-guide",cat:"compliance",icon:"🍽️",bg:"linear-gradient(135deg,#fff7ed,#fed7aa)",title:"FSSAI License 2025: Types, Fees, Process & Who Needs It",excerpt:"Complete guide to FSSAI food licenses. Basic, State and Central – know which applies to your food business and how to apply.",date:"Dec 27, 2024",author:"Legal Team",read:"7 min read"},
+  {slug:"gst-notice-guide",cat:"gst",icon:"⚠️",bg:"linear-gradient(135deg,#fef2f2,#fecaca)",title:"Received a GST Notice? Here's Exactly What to Do – A Step-by-Step Guide",excerpt:"Types of GST notices, their meanings, time limits for response, and how to draft a proper reply. Protect yourself from unfair demands.",date:"Dec 20, 2024",author:"GST Team",read:"9 min read"},
+  {slug:"new-tax-regime-2025",cat:"income-tax",icon:"📊",bg:"linear-gradient(135deg,#eff6ff,#dbeafe)",title:"New Tax Regime vs Old Tax Regime 2025: Which is Better for You?",excerpt:"Complete comparison of both tax regimes for FY 2025-26 with calculation examples for different income levels. Make the right choice.",date:"Dec 13, 2024",author:"Tax Team",read:"11 min read"},
+  {slug:"llp-benefits-guide",cat:"company-law",icon:"🤝",bg:"linear-gradient(135deg,#f0fdf4,#dcfce7)",title:"LLP vs Partnership Firm vs Company: Complete Comparison Guide 2025",excerpt:"Detailed comparison of LLP, Partnership Firm, Pvt Ltd and Sole Proprietorship. Liability, compliance, tax implications – all covered.",date:"Dec 6, 2024",author:"CS Team",read:"10 min read"},
+  {slug:"rera-guide",cat:"compliance",icon:"🏗️",bg:"linear-gradient(135deg,#fafafa,#f3f4f6)",title:"RERA Registration 2025: Complete Guide for Builders, Developers & Agents",excerpt:"Who needs RERA registration, the registration process, compliance requirements, penalties for non-compliance, and client protection.",date:"Nov 29, 2024",author:"Legal Team",read:"8 min read"},
+  {slug:"copyright-vs-trademark",cat:"trademark",icon:"©",bg:"linear-gradient(135deg,#faf5ff,#ede9fe)",title:"Copyright vs Trademark vs Patent: What's the Difference & What Do You Need?",excerpt:"Confused about IP protection? This guide clearly explains copyright, trademark, and patent – what each protects and which you need.",date:"Nov 22, 2024",author:"IP Team",read:"8 min read"},
+  {slug:"advance-tax-guide",cat:"income-tax",icon:"📅",bg:"linear-gradient(135deg,#fff7ed,#ffedd5)",title:"Advance Tax 2025: Due Dates, Calculation, and How to Avoid 234B/234C Interest",excerpt:"Complete guide to advance tax – who needs to pay, how to calculate, quarterly due dates, and tips to avoid interest charges.",date:"Nov 15, 2024",author:"Tax Team",read:"7 min read"},
+  {slug:"tds-guide-2025",cat:"income-tax",icon:"📋",bg:"linear-gradient(135deg,#f0fdf4,#dcfce7)",title:"TDS Compliance 2025: Rates, Due Dates & Common Mistakes to Avoid",excerpt:"TDS deduction rates for all payment types, quarterly filing deadlines, how to generate Form 16, and costly mistakes employers make.",date:"Nov 8, 2024",author:"CA Team",read:"9 min read"},
+  {slug:"section8-ngo-guide",cat:"company-law",icon:"🏛️",bg:"linear-gradient(135deg,#eff6ff,#dbeafe)",title:"Section 8 Company vs Trust vs Society: Best Structure for Your NGO in 2025",excerpt:"Choosing the right non-profit structure in India. This guide compares Section 8 Company, Trust and Society across key parameters.",date:"Nov 1, 2024",author:"CS Team",read:"9 min read"},
+  {slug:"itr-notice-guide",cat:"income-tax",icon:"📩",bg:"linear-gradient(135deg,#fff1f2,#ffe4e6)",title:"Income Tax Notice: Types, Meanings & How to Respond [Complete 2025 Guide]",excerpt:"Received an income tax notice? Don't panic. This guide explains every type of IT notice, what it means, and exactly how to respond.",date:"Oct 25, 2024",author:"Tax Team",read:"10 min read"},
+  {slug:"iso-certification-guide",cat:"compliance",icon:"🏅",bg:"linear-gradient(135deg,#fefce8,#fef9c3)",title:"ISO 9001 Certification 2025: Process, Cost, Benefits & Common Mistakes",excerpt:"Complete guide to ISO 9001:2015 QMS certification – from gap analysis to certificate. Who needs it, what it costs, and the exact process.",date:"Oct 18, 2024",author:"Compliance Team",read:"8 min read"},
+  {slug:"epf-esic-guide",cat:"compliance",icon:"👷",bg:"linear-gradient(135deg,#f0fdf4,#dcfce7)",title:"EPF and ESIC Compliance 2025: Registration, Contribution Rates & Due Dates",excerpt:"Everything employers need to know about PF and ESIC compliance – registration, monthly contributions, employee enrollment, and penalties.",date:"Oct 11, 2024",author:"HR Compliance Team",read:"8 min read"},
+  {slug:"gst-composition-scheme",cat:"gst",icon:"📋",bg:"linear-gradient(135deg,#eff6ff,#dbeafe)",title:"GST Composition Scheme 2025: Who Can Apply, Benefits & Limitations",excerpt:"Is GST Composition Scheme right for your business? Eligibility criteria, tax rates, benefits, restrictions, and how to opt-in.",date:"Oct 4, 2024",author:"GST Team",read:"7 min read"},
+  {slug:"iec-export-guide",cat:"compliance",icon:"🌍",bg:"linear-gradient(135deg,#fff7ed,#fed7aa)",title:"Import Export Code 2025: How to Get IEC, Use It & Claim Export Benefits",excerpt:"Complete guide to IEC registration – who needs it, application process, how to use it for customs clearance, and export incentive claims.",date:"Sep 27, 2024",author:"Trade Team",read:"7 min read"},
+  {slug:"digital-signature-guide",cat:"compliance",icon:"🔑",bg:"linear-gradient(135deg,#faf5ff,#ede9fe)",title:"Digital Signature Certificate 2025: Types, Uses & How to Get Class 3 DSC",excerpt:"What is a DSC, different classes, where to use it, validity, and step-by-step process to get Class 3 DSC in India.",date:"Sep 20, 2024",author:"Tech Team",read:"6 min read"}
+];
+let showing=9;
+let currentFilter='all';
+
+function renderBlogs(filter,count){
+  const filtered=filter==='all'?POSTS:POSTS.filter(p=>p.cat===filter);
+  const toShow=filtered.slice(0,count);
+  document.getElementById('blogGrid').innerHTML=toShow.map(p=>`
+    <a href="post.html?slug=${p.slug}" class="blog-card" style="text-decoration:none">
+      <div class="blog-thumb" style="background:${p.bg}">${p.icon}</div>
+      <div class="blog-body">
+        <div class="blog-category">${getCatLabel(p.cat)}</div>
+        <h3 class="blog-title">${p.title}</h3>
+        <p class="blog-excerpt">${p.excerpt}</p>
+        <div class="blog-meta">
+          <span>📅 ${p.date} · ⏱ ${p.read}</span>
+          <span class="blog-read-more">Read <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>`).join('');
+  const total=filter==='all'?POSTS.length:POSTS.filter(p=>p.cat===filter).length;
+  document.getElementById('loadMoreBtn').style.display=count>=total?'none':'inline-flex';
+}
+
+function getCatLabel(c){const m={gst:'📋 GST','company-law':'🏢 Company Law','income-tax':'💰 Income Tax',trademark:'™ Trademark',compliance:'✅ Compliance',startup:'🚀 Startup'};return m[c]||c}
+
+function filterBlogs(f,btn){
+  currentFilter=f;showing=9;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderBlogs(f,showing);
+}
+
+function loadMore(){showing+=9;renderBlogs(currentFilter,showing);}
+
+renderBlogs('all',showing);
+</script>
+</body></html>

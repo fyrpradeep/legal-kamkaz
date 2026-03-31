@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="lk-root" content="../"><meta name="lk-page" content="tools">
+<meta name="keywords" content="legal kamkaz, india number 1 legal platform, best legal firm india, top legal company india, company registration india, private limited company registration india, pvt ltd registration online india, LLP registration india, one person company OPC india, section 8 NGO company registration, partnership firm registration india, nidhi company registration, producer company FPO india,GST registration india online, GSTIN number apply, GST return filing GSTR-1 GSTR-3B, GST annual return GSTR-9 filing, GST notice reply expert india, GST audit india, GST reconciliation GSTR-2B,income tax return ITR filing india 2025, ITR-1 ITR-2 ITR-3 ITR-4 online filing, TDS return filing form 26Q 24Q,income tax notice reply expert, tax planning advisory india, advance tax calculation india,PAN card application india, form 15CA 15CB filing, business ITR filing india,trademark registration india online, brand name registration india, logo trademark india,trademark objection reply expert, trademark renewal india, copyright registration india,patent filing india, design registration india, trademark search india, trademark assignment,ROC annual filing AOC-4 MGT-7, MCA compliance india, DIR-3 KYC annual filing,LLP annual filing form 8 form 11, EPF PF registration india, payroll compliance india,accounting bookkeeping services india, statutory audit CA india, MCA event compliance,FSSAI food license india, MSME udyam registration india, import export code IEC DGFT,digital signature certificate DSC class 3, shop act license india, startup india DPIIT recognition,RERA registration india, ISO 9001 certification india,CA services jaipur rajasthan, legal services jaipur, legal services bikaner rajasthan,chartered accountant jaipur, company secretary CS jaipur, trademark attorney india,GST consultant india, tax consultant india, corporate legal services india,free legal consultation india, 50000 happy clients, pan india legal services,affordable legal services india, express company registration, online legal services india,legal compliance india, business registration india online, startup legal services india">
+<title>Income Tax Calculator FY 2025-26 | Legal Kamkaz</title>
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.calc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:768px){.calc-wrap{grid-template-columns:1fr}}
+.result-panel{background:var(--grad-dark);border-radius:20px;padding:28px;color:#fff}
+.rp-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:14px}
+.rp-row:last-child{border:none;padding-top:16px}
+.rp-label{color:rgba(255,255,255,.55)}
+.rp-val{color:#fff;font-weight:700}
+.rp-total .rp-label{color:rgba(255,255,255,.8);font-size:15px;font-weight:700}
+.rp-total .rp-val{font-size:22px;color:#60a5fa;font-family:var(--font-heading)}
+.regime-tab{display:grid;grid-template-columns:1fr 1fr;background:var(--gray-100);border-radius:12px;padding:4px;margin-bottom:24px}
+.rt-btn{padding:11px;border-radius:10px;border:none;background:transparent;font-size:13px;font-weight:600;color:var(--gray-500);cursor:pointer;transition:var(--transition);text-align:center}
+.rt-btn.active{background:#fff;color:var(--blue);box-shadow:var(--shadow-sm)}
+.slab-table{width:100%;border-collapse:collapse;margin-top:16px;border-radius:12px;overflow:hidden}
+.slab-table th{background:var(--navy);color:#fff;padding:10px 14px;text-align:left;font-size:13px}
+.slab-table td{padding:10px 14px;border-bottom:1px solid var(--gray-100);font-size:13px}
+.slab-table tr:nth-child(even) td{background:var(--off-white)}
+</style>
+</head>
+<body>
+<div id="lk-header"></div>
+<div class="page-hero" style="padding:50px 0"><div class="page-hero-bg"></div>
+<div class="container" style="position:relative;z-index:1">
+  <div class="label-tag white mb-12"><i class="fas fa-calculator"></i> Free Tool</div>
+  <h1 class="display-md text-white mb-8">Income Tax Calculator FY 2025-26</h1>
+  <p style="color:rgba(255,255,255,.65)">Compare Old vs New Tax Regime. Instant calculation with all deductions.</p>
+</div></div>
+<div class="breadcrumb-wrap"><div class="container"><div class="breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="index.html">Tools</a><span class="sep">/</span><span class="current">Income Tax Calculator</span></div></div></div>
+
+<section class="section"><div class="container" style="max-width:900px">
+  <div class="regime-tab">
+    <button class="rt-btn active" onclick="setRegime('new',this)">New Tax Regime (Default)</button>
+    <button class="rt-btn" onclick="setRegime('old',this)">Old Tax Regime</button>
+  </div>
+  <div class="calc-wrap">
+    <div style="background:#fff;border:1.5px solid var(--gray-200);border-radius:20px;padding:28px;box-shadow:var(--shadow)">
+      <h3 class="h3 mb-20">Enter Your Income Details</h3>
+      <div class="form-group"><label class="form-label">Annual Salary Income (₹)</label><input type="number" class="form-control" id="salary" placeholder="e.g., 1200000" oninput="calculate()"></div>
+      <div class="form-group"><label class="form-label">Business / Other Income (₹)</label><input type="number" class="form-control" id="other" placeholder="e.g., 0" oninput="calculate()"></div>
+      <div id="deductionFields">
+        <div class="form-group"><label class="form-label">Section 80C Investments (₹) <span style="color:var(--gray-400);font-size:12px">Max ₹1,50,000</span></label><input type="number" class="form-control" id="s80c" placeholder="LIC, PPF, ELSS..." oninput="calculate()" max="150000"></div>
+        <div class="form-group"><label class="form-label">Section 80D (Health Insurance) (₹)</label><input type="number" class="form-control" id="s80d" placeholder="Medical insurance premium" oninput="calculate()"></div>
+        <div class="form-group"><label class="form-label">HRA Exemption (₹)</label><input type="number" class="form-control" id="hra" placeholder="House Rent Allowance" oninput="calculate()"></div>
+        <div class="form-group"><label class="form-label">Home Loan Interest 24(b) (₹) <span style="color:var(--gray-400);font-size:12px">Max ₹2,00,000</span></label><input type="number" class="form-control" id="homeloan" placeholder="Paid interest" oninput="calculate()" max="200000"></div>
+      </div>
+      <div class="form-group"><label class="form-label">Residential Status</label>
+        <select class="form-control" id="resident" onchange="calculate()">
+          <option value="resident">Indian Resident</option>
+          <option value="senior">Senior Citizen (60–79 years)</option>
+          <option value="super">Super Senior (80+ years)</option>
+        </select>
+      </div>
+      <button onclick="calculate()" class="btn btn-primary w-full" style="justify-content:center">Calculate Tax</button>
+    </div>
+    <div class="result-panel">
+      <h3 style="font-family:var(--font-heading);font-size:18px;color:#fff;margin-bottom:20px">Tax Calculation Summary</h3>
+      <div class="rp-row"><span class="rp-label">Gross Total Income</span><span class="rp-val" id="rGross">₹0</span></div>
+      <div class="rp-row"><span class="rp-label">Total Deductions</span><span class="rp-val" id="rDed" style="color:#34d399">- ₹0</span></div>
+      <div class="rp-row"><span class="rp-label">Taxable Income</span><span class="rp-val" id="rTaxable">₹0</span></div>
+      <div class="rp-row"><span class="rp-label">Income Tax</span><span class="rp-val" id="rTax">₹0</span></div>
+      <div class="rp-row"><span class="rp-label">Surcharge</span><span class="rp-val" id="rSurcharge">₹0</span></div>
+      <div class="rp-row"><span class="rp-label">Health & Education Cess (4%)</span><span class="rp-val" id="rCess">₹0</span></div>
+      <div class="rp-row rp-total"><span class="rp-label">Total Tax Payable</span><span class="rp-val" id="rTotal">₹0</span></div>
+      <div style="background:rgba(255,255,255,.06);border-radius:12px;padding:14px;margin-top:16px">
+        <div style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:8px">Effective Tax Rate</div>
+        <div style="font-size:24px;font-weight:800;font-family:var(--font-heading);color:#60a5fa" id="rEffective">0%</div>
+        <div style="font-size:12px;color:rgba(255,255,255,.35);margin-top:4px" id="rRegime">New Tax Regime</div>
+      </div>
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)">
+        <a href="../contact.html" class="btn btn-outline-white w-full" style="justify-content:center;font-size:13px">Want to Save More Tax? Talk to Our CA</a>
+      </div>
+    </div>
+  </div>
+  <!-- Slab Reference -->
+  <div style="background:#fff;border:1.5px solid var(--gray-200);border-radius:20px;padding:28px;margin-top:24px;box-shadow:var(--shadow)">
+    <h3 class="h3 mb-4">FY 2025-26 Tax Slabs</h3>
+    <p class="text-muted mb-16 body-sm">Reference: Income tax slabs applicable for Assessment Year 2026-27</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div><h4 style="font-size:14px;font-weight:700;color:var(--blue);margin-bottom:10px">New Regime (Default)</h4>
+        <table class="slab-table"><thead><tr><th>Income Slab</th><th>Tax Rate</th></tr></thead><tbody>
+          <tr><td>Up to ₹3,00,000</td><td>NIL</td></tr>
+          <tr><td>₹3L – ₹7L</td><td>5%</td></tr>
+          <tr><td>₹7L – ₹10L</td><td>10%</td></tr>
+          <tr><td>₹10L – ₹12L</td><td>15%</td></tr>
+          <tr><td>₹12L – ₹15L</td><td>20%</td></tr>
+          <tr><td>Above ₹15L</td><td>30%</td></tr>
+        </tbody></table>
+        <p style="font-size:11px;color:var(--gray-400);margin-top:8px">* Rebate u/s 87A: Zero tax up to ₹7L income</p>
+      </div>
+      <div><h4 style="font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Old Regime</h4>
+        <table class="slab-table"><thead><tr><th>Income Slab</th><th>Tax Rate</th></tr></thead><tbody>
+          <tr><td>Up to ₹2,50,000</td><td>NIL</td></tr>
+          <tr><td>₹2.5L – ₹5L</td><td>5%</td></tr>
+          <tr><td>₹5L – ₹10L</td><td>20%</td></tr>
+          <tr><td>Above ₹10L</td><td>30%</td></tr>
+        </tbody></table>
+        <p style="font-size:11px;color:var(--gray-400);margin-top:8px">* Allows 80C, 80D, HRA deductions</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<div id="lk-footer"></div>
+<script src="../js/components.js"></script>
+<script>
+let regime='new';
+function setRegime(r,btn){
+  regime=r;
+  document.querySelectorAll('.rt-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('deductionFields').style.display=r==='old'?'block':'none';
+  document.getElementById('rRegime').textContent=r==='new'?'New Tax Regime':'Old Tax Regime';
+  calculate();
+}
+function fmt(n){return'₹'+Math.round(n).toLocaleString('en-IN')}
+function calcTax(income,r){
+  if(r==='new'){
+    const slabs=[[300000,0],[400000,.05],[300000,.10],[200000,.15],[300000,.20],[Infinity,.30]];
+    let tax=0,rem=income;
+    for(const[sl,rt]of slabs){const t=Math.min(rem,sl);tax+=t*rt;rem-=t;if(rem<=0)break}
+    return income<=700000?0:tax;
+  }else{
+    if(income<=250000)return 0;
+    let tax=0;
+    if(income>1000000)tax+=(income-1000000)*.30;
+    if(income>500000)tax+=Math.min(income-500000,500000)*.20;
+    if(income>250000)tax+=Math.min(income-250000,250000)*.05;
+    return income<=500000?0:tax;
+  }
+}
+function calculate(){
+  const sal=parseFloat(document.getElementById('salary').value)||0;
+  const oth=parseFloat(document.getElementById('other').value)||0;
+  const gross=sal+oth;
+  let ded=0;
+  if(regime==='old'){
+    ded+=Math.min(parseFloat(document.getElementById('s80c').value)||0,150000);
+    ded+=parseFloat(document.getElementById('s80d').value)||0;
+    ded+=parseFloat(document.getElementById('hra').value)||0;
+    ded+=Math.min(parseFloat(document.getElementById('homeloan').value)||0,200000);
+    ded+=50000; // Standard deduction
+  }else{
+    ded=75000; // Standard deduction new regime
+  }
+  const taxable=Math.max(0,gross-ded);
+  const tax=calcTax(taxable,regime);
+  const surcharge=tax>5000000?tax*.25:tax>2000000?tax*.15:tax>1000000?tax*.10:0;
+  const cess=(tax+surcharge)*.04;
+  const total=tax+surcharge+cess;
+  const effective=gross>0?(total/gross*100):0;
+  document.getElementById('rGross').textContent=fmt(gross);
+  document.getElementById('rDed').textContent='- '+fmt(ded);
+  document.getElementById('rTaxable').textContent=fmt(taxable);
+  document.getElementById('rTax').textContent=fmt(tax);
+  document.getElementById('rSurcharge').textContent=fmt(surcharge);
+  document.getElementById('rCess').textContent=fmt(cess);
+  document.getElementById('rTotal').textContent=fmt(total);
+  document.getElementById('rEffective').textContent=effective.toFixed(2)+'%';
+}
+setRegime('new',document.querySelector('.rt-btn'));
+</script>
+</body></html>

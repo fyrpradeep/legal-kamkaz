@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="lk-root" content="../"><meta name="lk-page" content="tools">
+<meta name="keywords" content="legal kamkaz, india number 1 legal platform, best legal firm india, top legal company india, company registration india, private limited company registration india, pvt ltd registration online india, LLP registration india, one person company OPC india, section 8 NGO company registration, partnership firm registration india, nidhi company registration, producer company FPO india,GST registration india online, GSTIN number apply, GST return filing GSTR-1 GSTR-3B, GST annual return GSTR-9 filing, GST notice reply expert india, GST audit india, GST reconciliation GSTR-2B,income tax return ITR filing india 2025, ITR-1 ITR-2 ITR-3 ITR-4 online filing, TDS return filing form 26Q 24Q,income tax notice reply expert, tax planning advisory india, advance tax calculation india,PAN card application india, form 15CA 15CB filing, business ITR filing india,trademark registration india online, brand name registration india, logo trademark india,trademark objection reply expert, trademark renewal india, copyright registration india,patent filing india, design registration india, trademark search india, trademark assignment,ROC annual filing AOC-4 MGT-7, MCA compliance india, DIR-3 KYC annual filing,LLP annual filing form 8 form 11, EPF PF registration india, payroll compliance india,accounting bookkeeping services india, statutory audit CA india, MCA event compliance,FSSAI food license india, MSME udyam registration india, import export code IEC DGFT,digital signature certificate DSC class 3, shop act license india, startup india DPIIT recognition,RERA registration india, ISO 9001 certification india,CA services jaipur rajasthan, legal services jaipur, legal services bikaner rajasthan,chartered accountant jaipur, company secretary CS jaipur, trademark attorney india,GST consultant india, tax consultant india, corporate legal services india,free legal consultation india, 50000 happy clients, pan india legal services,affordable legal services india, express company registration, online legal services india,legal compliance india, business registration india online, startup legal services india">
+<title>GST Calculator 2025 – Free Online | Legal Kamkaz</title>
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.calc-card{background:#fff;border:1.5px solid var(--gray-200);border-radius:24px;padding:36px;box-shadow:var(--shadow-md)}
+.result-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--gray-100)}
+.result-row:last-child{border:none;padding-top:16px}
+.result-label{font-size:15px;color:var(--gray-600)}
+.result-value{font-size:18px;font-weight:700;color:var(--gray-800)}
+.result-total .result-label{font-size:16px;font-weight:700;color:var(--gray-800)}
+.result-total .result-value{font-size:24px;color:var(--blue);font-family:var(--font-heading)}
+.slab-btns{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:24px}
+.slab-btn{padding:12px;border-radius:12px;border:2px solid var(--gray-200);background:#fff;font-size:14px;font-weight:700;color:var(--gray-600);cursor:pointer;transition:var(--transition);text-align:center}
+.slab-btn.active,.slab-btn:hover{border-color:var(--blue);background:var(--info-bg);color:var(--blue)}
+.type-toggle{display:grid;grid-template-columns:1fr 1fr;background:var(--gray-100);border-radius:12px;padding:4px;margin-bottom:24px}
+.type-btn{padding:10px;border-radius:10px;border:none;background:transparent;font-size:14px;font-weight:600;color:var(--gray-500);cursor:pointer;transition:var(--transition)}
+.type-btn.active{background:#fff;color:var(--blue);box-shadow:var(--shadow-sm)}
+</style>
+</head>
+<body>
+<div id="lk-header"></div>
+<div class="page-hero" style="padding:50px 0"><div class="page-hero-bg"></div>
+<div class="container" style="position:relative;z-index:1">
+  <div class="label-tag white mb-12"><i class="fas fa-calculator"></i> Free Tool</div>
+  <h1 class="display-md text-white mb-8">GST Calculator 2025</h1>
+  <p style="color:rgba(255,255,255,.65)">Calculate GST for all rates – 5%, 12%, 18%, 28%. Inclusive and exclusive price.</p>
+</div></div>
+<div class="breadcrumb-wrap"><div class="container"><div class="breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="index.html">Tools</a><span class="sep">/</span><span class="current">GST Calculator</span></div></div></div>
+<section class="section"><div class="container" style="max-width:680px">
+  <div class="calc-card">
+    <h2 class="h2 mb-8">GST Calculation</h2>
+    <p class="text-muted mb-28">Enter the price and select GST rate to calculate instantly.</p>
+    <!-- Calculation Type -->
+    <div class="type-toggle">
+      <button class="type-btn active" onclick="setType('exclusive',this)">GST Exclusive (Add GST)</button>
+      <button class="type-btn" onclick="setType('inclusive',this)">GST Inclusive (Extract GST)</button>
+    </div>
+    <!-- Amount -->
+    <div class="form-group">
+      <label class="form-label" id="amtLabel">Base Amount (₹) – Before GST</label>
+      <input type="number" class="form-control" id="amount" placeholder="Enter amount" oninput="calculate()" style="font-size:20px;padding:16px">
+    </div>
+    <!-- GST Slabs -->
+    <div class="form-label mb-8">Select GST Rate</div>
+    <div class="slab-btns">
+      <button class="slab-btn" onclick="setSlab(0,this)">0%</button>
+      <button class="slab-btn" onclick="setSlab(5,this)">5%</button>
+      <button class="slab-btn" onclick="setSlab(12,this)">12%</button>
+      <button class="slab-btn active" onclick="setSlab(18,this)">18%</button>
+      <button class="slab-btn" onclick="setSlab(28,this)">28%</button>
+    </div>
+    <!-- Results -->
+    <div style="background:var(--off-white);border-radius:16px;padding:24px;margin-top:8px">
+      <div class="result-row"><span class="result-label">Base Amount (Before GST)</span><span class="result-value" id="rBase">₹0.00</span></div>
+      <div class="result-row"><span class="result-label" id="rCGSTLabel">CGST (9%)</span><span class="result-value" id="rCGST" style="color:var(--teal)">₹0.00</span></div>
+      <div class="result-row"><span class="result-label" id="rSGSTLabel">SGST (9%)</span><span class="result-value" id="rSGST" style="color:var(--teal)">₹0.00</span></div>
+      <div class="result-row"><span class="result-label" id="rIGSTLabel">IGST (18%) – Inter-state</span><span class="result-value" id="rIGST" style="color:var(--blue)">₹0.00</span></div>
+      <div class="result-row result-total"><span class="result-label">Total Amount (After GST)</span><span class="result-value" id="rTotal">₹0.00</span></div>
+    </div>
+    <button onclick="resetCalc()" class="btn btn-outline btn-sm" style="margin-top:16px"><i class="fas fa-redo"></i> Reset</button>
+  </div>
+  <!-- Info Table -->
+  <div class="calc-card" style="margin-top:24px">
+    <h3 class="h3 mb-16">GST Rate Reference Table</h3>
+    <table style="width:100%;border-collapse:collapse">
+      <thead><tr style="background:var(--navy);color:#fff"><th style="padding:12px 16px;text-align:left;font-size:14px">GST Rate</th><th style="padding:12px 16px;text-align:left;font-size:14px">CGST</th><th style="padding:12px 16px;text-align:left;font-size:14px">SGST</th><th style="padding:12px 16px;text-align:left;font-size:14px">IGST</th><th style="padding:12px 16px;text-align:left;font-size:14px">Common Items</th></tr></thead>
+      <tbody>
+        <tr style="border-bottom:1px solid var(--gray-200)"><td style="padding:11px 16px;font-weight:700">0%</td><td style="padding:11px 16px">0%</td><td style="padding:11px 16px">0%</td><td style="padding:11px 16px">0%</td><td style="padding:11px 16px;font-size:13px">Essential food items, fresh milk, vegetables</td></tr>
+        <tr style="border-bottom:1px solid var(--gray-200);background:var(--off-white)"><td style="padding:11px 16px;font-weight:700">5%</td><td style="padding:11px 16px">2.5%</td><td style="padding:11px 16px">2.5%</td><td style="padding:11px 16px">5%</td><td style="padding:11px 16px;font-size:13px">Edible oil, sugar, tea, coffee, medicines</td></tr>
+        <tr style="border-bottom:1px solid var(--gray-200)"><td style="padding:11px 16px;font-weight:700">12%</td><td style="padding:11px 16px">6%</td><td style="padding:11px 16px">6%</td><td style="padding:11px 16px">12%</td><td style="padding:11px 16px;font-size:13px">Processed food, computers, business class air tickets</td></tr>
+        <tr style="border-bottom:1px solid var(--gray-200);background:var(--off-white)"><td style="padding:11px 16px;font-weight:700">18%</td><td style="padding:11px 16px">9%</td><td style="padding:11px 16px">9%</td><td style="padding:11px 16px">18%</td><td style="padding:11px 16px;font-size:13px">Most services, electronics, restaurant food</td></tr>
+        <tr><td style="padding:11px 16px;font-weight:700">28%</td><td style="padding:11px 16px">14%</td><td style="padding:11px 16px">14%</td><td style="padding:11px 16px">28%</td><td style="padding:11px 16px;font-size:13px">Luxury cars, cigarettes, aerated drinks, casinos</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+<div id="lk-footer"></div>
+<script src="../js/components.js"></script>
+<script>
+let gstRate=18,calcType='exclusive';
+function setSlab(rate,btn){
+  gstRate=rate;
+  document.querySelectorAll('.slab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  calculate();
+}
+function setType(type,btn){
+  calcType=type;
+  document.querySelectorAll('.type-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('amtLabel').textContent=type==='exclusive'?'Base Amount (₹) – Before GST':'Total Amount (₹) – GST Inclusive';
+  calculate();
+}
+function fmt(n){return'₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calculate(){
+  const v=parseFloat(document.getElementById('amount').value)||0;
+  let base,gst;
+  if(calcType==='exclusive'){base=v;gst=v*gstRate/100}
+  else{base=v/(1+gstRate/100);gst=v-base}
+  const total=base+gst;
+  const half=gst/2;
+  document.getElementById('rBase').textContent=fmt(base);
+  document.getElementById('rCGST').textContent=fmt(half);
+  document.getElementById('rSGST').textContent=fmt(half);
+  document.getElementById('rIGST').textContent=fmt(gst);
+  document.getElementById('rTotal').textContent=fmt(total);
+  const halfRate=gstRate/2;
+  document.getElementById('rCGSTLabel').textContent=`CGST (${halfRate}%)`;
+  document.getElementById('rSGSTLabel').textContent=`SGST (${halfRate}%) – Intra-state`;
+  document.getElementById('rIGSTLabel').textContent=`IGST (${gstRate}%) – Inter-state`;
+}
+function resetCalc(){document.getElementById('amount').value='';calculate()}
+</script>
+</body></html>
